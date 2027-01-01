@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "stamped-passports-travel-audit",
+  "version": "1.0.1",
+  "description": "Audit TravelJoy proposals against traveler needs and produce a complete itinerary handoff and client meeting script.",
+  "author": {
+    "name": "Adrian Moseley"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/admoseley/stamped-passports-travel-audit"
+}

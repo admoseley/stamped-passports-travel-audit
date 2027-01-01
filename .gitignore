@@ -1,0 +1,18 @@
+# Generated files and local editor/OS state
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+# Client documents and outputs belong outside this source repository.
+/client-data/
+/inputs/
+/outputs/
+/private/
+.env
+.env.*
+*.pem
+# Distribution artifacts are generated from source, not maintained copies.
+/dist/
+*.zip

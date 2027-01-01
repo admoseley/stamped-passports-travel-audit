@@ -1,0 +1,35 @@
+{
+  "days": [
+    {
+      "date": "2030-06-26",
+      "meals": {
+        "breakfast": "Before airport departure; separate cost",
+        "lunch": "Airport meal; separate cost",
+        "dinner": "Hotel dining; inclusion requires confirmation"
+      },
+      "events": [
+        {
+          "title": "Fictional transfer block",
+          "start": "2030-06-26T15:00:00-06:00",
+          "end": "2030-06-26T16:00:00-06:00"
+        }
+      ]
+    }
+  ],
+  "costs": [
+    {
+      "id": "package",
+      "amount": 1000,
+      "currency": "USD",
+      "mandatory": true,
+      "included_in": null
+    },
+    {
+      "id": "hotel",
+      "amount": 700,
+      "currency": "USD",
+      "mandatory": true,
+      "included_in": "package"
+    }
+  ]
+}
